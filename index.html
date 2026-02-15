@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+<style>
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+font-family:Arial;
+color:white;
+text-align:center;
+overflow:hidden;
+}
+button{
+padding:15px 30px;
+font-size:18px;
+margin:10px;
+border:none;
+border-radius:30px;
+cursor:pointer;
+}
+#yes{background:#00ff88;color:black;}
+#no{background:red;color:white;position:absolute;}
+#msg{display:none;font-size:24px;margin-top:20px;}
+</style>
+</head>
+
+<body>
+
+<div>
+<h1>Can I be your boyfriend? ❤️</h1>
+
+<button id="yes" onclick="yesClick()">Yes 💕</button>
+<button id="no" onmouseover="moveNo()">No 😢</button>
+
+<div id="msg">You made me the happiest person alive ❤️</div>
+</div>
+
+<script>
+function yesClick(){
+document.getElementById("msg").style.display="block";
+}
+
+function moveNo(){
+let btn=document.getElementById("no");
+btn.style.left=Math.random()*80+"vw";
+btn.style.top=Math.random()*80+"vh";
+}
+</script>
+
+</body>
+</html>
